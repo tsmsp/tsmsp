@@ -31,7 +31,7 @@ Consistency over noise. A record of my GitHub contributions, current streak and 
     <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" /><br/><sub><b>React</b></sub></td>
     <td align="center" width="115"><img src="https://cdn.simpleicons.org/nextdotjs/FF79B6" width="32" height="32" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
     <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
-    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" /><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
     <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React Native" /><br/><sub><b>React Native</b></sub></td>
     <td align="center" width="115"><img src="https://cdn.simpleicons.org/expo/FF79B6" width="32" height="32" alt="Expo" /><br/><sub><b>Expo</b></sub></td>
   </tr>
@@ -42,8 +42,8 @@ Consistency over noise. A record of my GitHub contributions, current streak and 
     <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="32" height="32" alt="Kubernetes" /><br/><sub><b>Kubernetes</b></sub></td>
     <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="32" height="32" alt="Google Cloud" /><br/><sub><b>Google Cloud</b></sub></td>
     <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" /><br/><sub><b>C</b></sub></td>
-    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" /><br/><sub><b>C++</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
   </tr>
 </table>
 
