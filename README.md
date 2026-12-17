@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/pink-signal-hero.svg" width="920" alt="Thiago — Software Engineer and Founder" />
+  <img src="assets/pink-signal-portrait-hero.svg" width="920" alt="Thiago — Software Engineer and Founder" />
 </p>
 
-### ▪ 01 / About
+<p align="center">
+  <img src="assets/pink-signal-about.svg" width="920" alt="About: building Doozyer; engineering web and mobile products, cloud infrastructure, audio, wearables and embedded systems; Brazilian engineer based in Canada." />
+</p>
 
-Software engineer and founder based in Canada. I build digital products across web, mobile, AI and embedded systems, with a focus on thoughtful design and practical engineering.
-
-### ▪ 02 / Days in code
+### ▪ days in code `git streak`
 
 Consistency over noise. A record of my GitHub contributions, current streak and longest streak.
 
@@ -22,19 +22,38 @@ Consistency over noise. A record of my GitHub contributions, current streak and 
   </a>
 </p>
 
-### ▪ 03 / Engineering stack
+### ▪ stack `ls ./stack`
 
-<p align="center">
-  <img width="920" src="assets/pink-signal-stack.svg" alt="React, TypeScript, Next.js, Expo, React Native, Node.js, Firebase, Google Cloud, Docker, Kubernetes, Swift and ESP32" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" /><br/><sub><b>React</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.simpleicons.org/nextdotjs/FF79B6" width="32" height="32" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" /><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React Native" /><br/><sub><b>React Native</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.simpleicons.org/expo/FF79B6" width="32" height="32" alt="Expo" /><br/><sub><b>Expo</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="32" height="32" alt="Swift" /><br/><sub><b>Swift</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="32" height="32" alt="Firebase" /><br/><sub><b>Firebase</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" /><br/><sub><b>Docker</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="32" height="32" alt="Kubernetes" /><br/><sub><b>Kubernetes</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="32" height="32" alt="Google Cloud" /><br/><sub><b>Google Cloud</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" /><br/><sub><b>C</b></sub></td>
+    <td align="center" width="115"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
+  </tr>
+</table>
 
-### ▪ 04 / Selected projects
+### ▪ projects `ls ./projects`
 
 <p align="center">
   <img width="920" src="assets/pink-signal-projects.svg" alt="Doozyer — construction technology; WaveEQ — native macOS audio engineering; ChronoCraft — wearable interfaces; DNS Guard — embedded networking" />
 </p>
 
-### ▪ 05 / GitHub statistics
+### ▪ statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tsmsp&amp;count_private=true&amp;show_icons=true&amp;bg_color=1C1C20&amp;title_color=FF79B6&amp;text_color=D5D1DB&amp;icon_color=FF79B6&amp;border_color=39343B&amp;border_radius=10" alt="GitHub statistics for tsmsp" />
