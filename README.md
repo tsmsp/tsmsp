@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/green-signal-portrait-hero.svg" width="920" alt="Thiago — Software Engineer and Founder" />
+  <img src="assets/green-signal-hero.svg" width="920" alt="Thiago — Software Engineer and Founder" />
 </p>
 
 <p align="center">
@@ -13,12 +13,6 @@ Consistency over noise. A record of my GitHub contributions, current streak and 
 <p align="center">
   <a href="https://github.com/tsmsp">
     <img width="920" src="https://streak-stats.demolab.com/?user=tsmsp&amp;theme=dark&amp;background=090D0B&amp;border=29372F&amp;stroke=29372F&amp;ring=39D353&amp;fire=39D353&amp;currStreakNum=B7F5C5&amp;sideNums=E6EDF3&amp;currStreakLabel=39D353&amp;sideLabels=B0D3B9&amp;dates=9CAEA3&amp;border_radius=10&amp;date_format=M%20j%5B%2C%20Y%5D&amp;card_width=920" alt="GitHub Streak — Total Contributions, Current Streak and Longest Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/tsmsp?tab=overview">
-    <img width="920" src="https://ghchart.rshah.org/39d353/tsmsp" alt="GitHub contribution calendar" />
   </a>
 </p>
 
